@@ -1,3 +1,2 @@
 import os,re
-n=os.listdir('/input')[0]
-open('/output/'+n[:-2]+'out','w').write(str(sum(map(int,re.findall(r'took=(\d{1,30})ms',open('/input/'+n).read())))))
+n,=os.listdir(d:='/input/');open(f'/output/{n[:-2]}out','w').write(f'{sum(map(int,re.findall(r'took=(\d{1,30})ms',open(d+n).read())))}')
